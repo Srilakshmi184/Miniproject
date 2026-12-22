@@ -1,59 +1,89 @@
-## Title of the Project
-Small description about the project like one below
-The integration of a chatbot within a hostel booking system, aimed at streamlining the reservation process for students and improving the overall user experience.
+## Merkle Optimized Decentralized Framework for Digital Evidence Integrity
+
+A blockchain-based digital evidence management system that combines SHA-256 cryptographic hashing, Merkle Tree verification, and decentralized custody logging to ensure the integrity, security, and traceability of digital forensic evidence.
 
 ## About
-<!--Detailed Description about the project-->
-Tailored Chatbot for Hostel Booking System is a project designed to integrate a chatbot that leverages advanced natural language processing techniques to understand and respond to user queries to the hostel booking system. Traditional hostel booking processes are often time-consuming and involve manual searches and extensive communication with hostel staff. This project seeks to overcome these challenges by creating an easy-to-use chatbot interface that assists students in addressing inquiries.
+
+The Merkle Optimized Decentralized Framework for Digital Evidence Integrity is a project designed to securely manage and verify digital evidence during forensic investigations. Traditional evidence management systems rely on centralized databases, where records can be modified by administrators without leaving independent proof of changes.
+
+This project addresses these challenges by integrating cryptographic hashing, Merkle Tree technology, and blockchain-based custody logging. Digital evidence files are stored securely off-chain, while their SHA-256 hashes, Merkle roots, and custody details are recorded on a permissioned blockchain.The system allows investigators to verify whether evidence has been modified and maintain a transparent record of who accessed or handled the evidence, when it was accessed, and what actions were performed.By combining these technologies, the framework improves evidence integrity, tamper detection, verification efficiency, and accountability throughout the digital forensic investigation process.
 
 ## Features
-<!--List the features of the project as shown below-->
-- Implements advance neural network method.
-- A framework based application for deployment purpose.
-- High scalability.
-- Less time complexity.
-- A specific scope of Chatbot response model, using json data format.
+
+- SHA-256 Cryptographic Hashing: Generates a unique digital fingerprint for every evidence file to detect unauthorized modifications.
+- Merkle Tree Optimization: Combines multiple evidence hashes into a single Merkle Root for efficient batch verification.
+- Blockchain-Based Custody Logging: Records evidence-related activities in a decentralized and tamper-evident ledger.
+- Evidence Integrity Verification: Detects whether an evidence file has been modified after registration.
+- Secure Off-Chain Storage: Stores original digital evidence files separately from blockchain records.
+- Individual Evidence Verification: Verifies individual evidence using compact Merkle Proofs.
+- Custody History Tracking: Maintains details of evidence collection, transfer, analysis, and storage.
+- Role-Based Access Control: Provides controlled access to evidence based on user roles.
+- Audit and Reporting: Generates evidence verification results and complete custody history.
+- High Scalability: Reduces blockchain transactions by storing one Merkle Root for a batch of evidence files.
 
 ## Requirements
-<!--List the requirements of the project as shown below-->
-* Operating System: Requires a 64-bit OS (Windows 10 or Ubuntu) for compatibility with deep learning frameworks.
-* Development Environment: Python 3.6 or later is necessary for coding the sign language detection system.
-* Deep Learning Frameworks: TensorFlow for model training, MediaPipe for hand gesture recognition.
-* Image Processing Libraries: OpenCV is essential for efficient image processing and real-time hand gesture recognition.
-* Version Control: Implementation of Git for collaborative development and effective code management.
-* IDE: Use of VSCode as the Integrated Development Environment for coding, debugging, and version control integration.
-* Additional Dependencies: Includes scikit-learn, TensorFlow (versions 2.4.1), TensorFlow GPU, OpenCV, and Mediapipe for deep learning tasks.
+
+- Operating System: Windows 10/11 (64-bit) or Ubuntu.
+- Programming Language: Python 3.x for implementing hashing, Merkle Tree construction, and verification modules.
+- Blockchain Platform: Ethereum or a private/permissioned Ethereum-compatible blockchain network for custody-event logging.
+- Smart Contracts: Solidity for implementing evidence registration and custody management.
+- Cryptographic Algorithm: SHA-256 for generating digital fingerprints of evidence files.
+- Web3 Integration: Web3.py or Web3.js for interacting with the blockchain network.
+- Database/Storage: Secure off-chain storage for maintaining original digital evidence files and metadata.
+  
+## Frontend: 
+
+HTML, CSS, and JavaScript for developing the user interface.
+
+## Development Environment: 
+
+Visual Studio Code for coding, debugging, and project development.
+
+## Version Control:
+Git and GitHub for source-code management and collaboration.
+
+## Additional Dependencies: 
+Python hashlib, Web3.py, and other required libraries for cryptographic operations and blockchain interaction.
 
 ## System Architecture
-<!--Embed the system architecture diagram as shown below-->
 
-![Screenshot 2023-11-25 133637](https://github.com/<<yourusername>>/Hand-Gesture-Recognition-System/assets/75235455/a60c11f3-0a11-47fb-ac89-755d5f45c995)
+The proposed system consists of the following major modules:
+1. Evidence Collection Module
+2. Secure Off-Chain Storage Module
+3. SHA-256 Hashing Module
+4. Merkle Tree Construction Module
+5. Blockchain Custody Logging Module
+6. Merkle Proof Verification Module
+7. Audit and Reporting Module
 
 
 ## Output
 
-<!--Embed the Output picture at respective places as shown below as shown below-->
-#### Output1 - Name of the output
+#### Output1 - Digital Evidence Registration
 
-![Screenshot 2023-11-25 134037](https://github.com/<<yourusername>>/Hand-Gesture-Recognition-System/assets/75235455/8c2b6b5c-5ed2-4ec4-b18e-5b6625402c16)
+#### Output2 - Merkle tree generation
 
-#### Output2 - Name of the output
-![Screenshot 2023-11-25 134253](https://github.com/<<yourusername>>/Hand-Gesture-Recognition-System/assets/75235455/5e05c981-05ca-4aaa-aea2-d918dcf25cb7)
+<img width="1400" height="1027" alt="image" src="https://github.com/user-attachments/assets/0fb0b874-506e-4701-904d-95a39afb1ada" />
 
-Detection Accuracy: 96.7%
-Note: These metrics can be customized based on your actual performance evaluations.
+#### Output3 – Evidence Integrity Verification
 
+- VERIFIED: Evidence integrity is maintained.
+- FAILED: Evidence has been modified or verification failed.
+- NOT FOUND: Evidence or its corresponding record does not exist.
 
 ## Results and Impact
-<!--Give the results and impact as shown below-->
-The Sign Language Detection System enhances accessibility for individuals with hearing and speech impairments, providing a valuable tool for inclusive communication. The project's integration of computer vision and deep learning showcases its potential for intuitive and interactive human-computer interaction.
 
-This project serves as a foundation for future developments in assistive technologies and contributes to creating a more inclusive and accessible digital environment.
+The Merkle Optimized Decentralized Framework for Digital Evidence Integrity provides a secure and efficient approach to managing digital forensic evidence. By integrating SHA-256 hashing, Merkle Tree optimization, and blockchain technology, the system helps detect unauthorized modifications and maintains a reliable record of evidence custody.
 
 ## Articles published / References
-1. N. S. Gupta, S. K. Rout, S. Barik, R. R. Kalangi, and B. Swampa, “Enhancing Heart Disease Prediction Accuracy Through Hybrid Machine Learning Methods ”, EAI Endorsed Trans IoT, vol. 10, Mar. 2024.
-2. A. A. BIN ZAINUDDIN, “Enhancing IoT Security: A Synergy of Machine Learning, Artificial Intelligence, and Blockchain”, Data Science Insights, vol. 2, no. 1, Feb. 2024.
 
+1. S. Bonomi, M. Casini, and C. Ciccotelli, “B-CoC: A Blockchain-based Chain of Custody for Evidence Management in Digital Forensics,” arXiv:1807.10359, 2018.
+
+2. “Blockchain-based Chain of Custody,” Proceedings of the 15th International Conference on Availability, Reliability and Security (ARES 2020), ACM, 2020.
+
+3. “ForensicChain: Blockchain-Based Secure Digital Forensic Investigations,” Springer Nature Link, Studies in Computational Intelligence.
+
+4. “Evidence Preservation in Digital Forensics: An Approach Using Blockchain and LSTM-Based Steganography,” Electronics, vol. 13, no. 18, p. 3729, 2024.
 
 
 
